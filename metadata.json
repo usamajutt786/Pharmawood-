@@ -1,0 +1,8 @@
+{
+  "name": "Pharmawood — AI Pharmacy Outreach & Acquisition Platform",
+  "description": "Enterprise B2B pharmaceutical marketplace outreach, pharmacy discovery, compliance, and onboarding automation platform for European pharmacies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

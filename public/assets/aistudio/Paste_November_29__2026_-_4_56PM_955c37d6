@@ -1,0 +1,1512 @@
+# MASTER DEVELOPMENT PROMPT — PHARMAWOOD AI PHARMACY OUTREACH PLATFORM
+
+## 1. Project Overview
+
+Act as a senior UI/UX designer, enterprise SaaS architect, and expert React frontend engineer.
+
+Design and develop a premium, highly interactive, enterprise-grade frontend application named:
+
+**Pharmawood — AI Pharmacy Outreach & Acquisition Platform**
+
+Pharmawood is an Austria-based B2B pharmaceutical marketplace that connects pharmacies across Europe, allowing eligible businesses to source medicines, offer available inventory, and address medicine supply shortages through pharmacy-to-pharmacy trading.
+
+The purpose of this application is to automate pharmacy discovery, lead qualification, personalized B2B email outreach, pharmacy registration, onboarding, and campaign performance monitoring through intelligent AI agents.
+
+The application should look like a mature, commercially available SaaS product, not a basic prototype, generic CRM template, or unfinished admin dashboard.
+
+## 2. Critical Development Instructions — FRONTEND ONLY
+
+This is strictly a frontend development project.
+
+- Do not create any backend server.
+- Do not implement actual API endpoints.
+- Do not connect to external databases.
+- Do not connect real AI APIs.
+- Do not send actual emails.
+- Do not perform real web scraping.
+- Do not require API keys or external credentials.
+- Do not implement real authentication.
+- Do not require paid third-party services.
+- Do not implement server-side processing.
+
+However, every frontend feature must behave as if it is connected to a fully functional production backend.
+
+Use realistic mock datasets, JavaScript state management, simulated API responses, asynchronous loading states, and browser localStorage for data persistence.
+
+Every button, dropdown, filter, navigation item, modal, form, table, search field, toggle, chart, pagination control, and action menu must be functional.
+
+Simulate AI processing, pharmacy discovery, email generation, campaign execution, email responses, onboarding, registration tracking, and analytics updates.
+
+When a user performs an action, update all relevant application data and dashboard statistics.
+
+Do not create static buttons or placeholder pages. Do not leave any feature unfinished.
+
+Clearly identify the environment as a demonstration mode without making the interface look like an unfinished product.
+
+## 3. Technology Stack
+
+Use the following frontend technologies:
+
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React Icons
+- Recharts
+- Framer Motion
+- React Router or an equivalent client-side navigation system
+- React Context or Zustand for centralized state management
+- localStorage for persistent mock data
+
+Create reusable components and a clean, modular folder structure.
+
+Ensure that the application can be built and deployed on Vercel as a standalone frontend without any backend dependencies.
+
+## 4. Brand Identity and Visual Design
+
+Use the provided Pharmawood brand references, logo, website screenshots, and pharmacy imagery as the primary visual direction.
+
+The application should communicate pharmaceutical professionalism, trust, intelligence, regulatory awareness, and premium European design.
+
+Use the following approximate brand palette:
+
+- Primary Deep Teal: #2C5058
+- Secondary Teal: #466B73
+- Premium Gold: #CBAA60
+- Light Sage: #D5E4DF
+- Soft Background: #EDF3F1
+- Pure White: #FFFFFF
+- Primary Text: #243A40
+- Secondary Text: #647B80
+- Success: #27866D
+- Warning: #D99C35
+- Error: #C85858
+- Border Color: #DEE7E4
+
+Use the actual uploaded Pharmawood logo wherever available.
+
+Design guidelines:
+
+- Premium European healthcare SaaS aesthetic.
+- Elegant, spacious, professional layouts.
+- Deep teal fixed navigation sidebar.
+- Gold accents for important actions and premium features.
+- Clean white and sage-colored dashboard surfaces.
+- Subtle shadows and refined borders.
+- Professional typography using Inter or Manrope.
+- Elegant serif typography for selected brand-oriented headings.
+- Smooth micro-interactions and page transitions.
+- Consistent iconography.
+- Beautiful data visualizations.
+- Professional empty states and loading skeletons.
+- Avoid excessive gradients, unnecessary illustrations, oversized cards, and excessive whitespace.
+- Avoid generic purple AI-themed designs.
+
+The application should be visually impressive enough to present directly to the Pharmawood stakeholders.
+
+## 5. Global Application Layout
+
+Create a fixed left sidebar, fixed top navigation header, and independently scrollable main content area.
+
+The sidebar should remain fixed while scrolling through long tables or dashboard content.
+
+### Sidebar Navigation
+
+Organize navigation into the following categories:
+
+**WORKSPACE**
+
+- Overview
+- AI Command Center
+- Pharmacy Discovery
+- Pharmacy Database
+- EU Coverage Map
+
+**ACQUISITION**
+
+- Lead Qualification
+- Campaigns
+- Email Templates
+- Outreach Sequences
+- AI Inbox
+
+**CONVERSION**
+
+- Registration Management
+- Pharmacy Onboarding
+- Follow-up Tasks
+
+**INTELLIGENCE**
+
+- Campaign Analytics
+- Email Deliverability
+- Reports
+
+**CONFIGURATION**
+
+- Compliance Center
+- AI Agent Configuration
+- Integrations
+- Activity & Audit Logs
+- Team Management
+- Settings
+
+Allow the sidebar to collapse into an icon-only navigation panel.
+
+### Top Navigation
+
+Include:
+
+- Global search
+- English/German language switcher
+- Date range selector
+- Notification center
+- AI agent operational status
+- Demo mode indicator
+- User profile dropdown
+- Emergency Pause button
+
+Global search should return matching pharmacies, campaigns, leads, and registrations.
+
+## 6. Authentication Screens
+
+Create visually premium demonstration authentication screens:
+
+- Login
+- Forgot password
+- Reset password
+
+Use Pharmawood branding and the supplied pharmacy imagery.
+
+Allow users to enter demonstration credentials and access the dashboard.
+
+Include simulated role switching between:
+
+- Administrator
+- Campaign Manager
+- Compliance Reviewer
+- Analyst
+
+These are frontend demonstration roles only.
+
+## 7. Executive Overview Dashboard
+
+Create an exceptional executive dashboard that immediately communicates the value of Pharmawood's AI outreach platform.
+
+Include KPI cards for:
+
+- Total discovered pharmacies
+- Verified pharmacy contacts
+- Eligible outreach contacts
+- Emails sent
+- Positive responses
+- Qualified leads
+- Pending registrations
+- Completed registrations
+- Active campaigns
+- Conversion rate
+
+Each KPI should include an icon, percentage trend, comparison against the previous period, and clickable navigation to its respective module.
+
+### Dashboard Charts
+
+Include:
+
+- Pharmacy acquisition funnel
+- Daily email outreach activity
+- Weekly registration growth
+- Country-wise pharmacy distribution
+- Lead qualification breakdown
+- Campaign conversion performance
+- Email delivery and bounce statistics
+- AI agent activity timeline
+
+### Additional Dashboard Sections
+
+Include:
+
+- Interactive EU pharmacy coverage map
+- Active AI agents and their current tasks
+- Recent interested pharmacies
+- Campaign performance summary
+- Pending onboarding cases
+- Compliance alerts
+- Email deliverability health
+- AI-generated business recommendations
+- Monthly outreach target progress
+- Quick action buttons
+
+Quick actions:
+
+- Discover New Pharmacies
+- Launch Campaign
+- Generate Email
+- Review Qualified Leads
+- View Registrations
+- Configure Integrations
+
+All dashboard statistics must react to changes made throughout the application.
+
+## 8. AI Command Center
+
+Create a visually advanced central control panel for all AI agents.
+
+Display the following agents:
+
+1. Pharmacy Discovery Agent
+2. Contact Enrichment Agent
+3. Lead Qualification Agent
+4. Compliance Validation Agent
+5. Email Personalization Agent
+6. Outreach Execution Agent
+7. Email Response Analysis Agent
+8. Follow-up Agent
+9. Registration Assistant Agent
+10. Onboarding Support Agent
+11. Campaign Analytics Agent
+12. Deliverability Monitoring Agent
+
+Each agent card should show:
+
+- Agent name
+- Agent icon
+- Current operational status
+- Current task
+- Tasks completed
+- Success rate
+- Last execution
+- Next scheduled execution
+- Simulated API usage
+- Activity progress bar
+
+Available actions:
+
+- Start Agent
+- Pause Agent
+- Restart Agent
+- Configure Agent
+- View Activity
+- Run Test
+
+When an agent starts, simulate a realistic execution sequence with progress updates and operational logs.
+
+### AI Workflow Visualization
+
+Create a connected workflow diagram:
+
+Pharmacy Discovery → Contact Enrichment → Verification → Lead Qualification → Compliance Validation → Email Personalization → Outreach → Response Classification → Registration → Onboarding → Analytics.
+
+Use animated connections to indicate active processing stages.
+
+Include a global Start Automation and Emergency Stop feature.
+
+Emergency Stop must immediately pause all simulated email campaigns and automation tasks. Resuming must require confirmation.
+
+## 9. Pharmacy Discovery Module
+
+Build a complete pharmacy research interface.
+
+Allow users to configure a discovery job with:
+
+- Target country
+- Target region
+- City
+- Pharmacy business type
+- Discovery source
+- Maximum number of results
+- Website availability
+- Contact availability
+- Business email requirement
+- Verification requirement
+
+Include all 27 European Union member states as selectable markets.
+
+Set Austria and Germany as initial priority markets.
+
+### Discovery Sources
+
+Provide simulated integration options for:
+
+- Public pharmacy directories
+- National pharmacy registers
+- Authorized business directories
+- Google Places API
+- Existing client pharmacy database
+- CSV import
+- Manual entry
+- Custom authorized data providers
+
+### Discovery Simulation
+
+When the user clicks Start Discovery:
+
+- Display a processing modal.
+- Show records being discovered in real time.
+- Simulate data extraction.
+- Simulate duplicate detection.
+- Simulate contact enrichment.
+- Display verification progress.
+- Add newly discovered pharmacies to the centralized database.
+- Update dashboard statistics.
+
+Include controls to pause, resume, or cancel a discovery job.
+
+Display discovery history, including:
+
+- Job ID
+- Country
+- Source
+- Start date
+- Records discovered
+- Duplicates removed
+- Verified contacts
+- Failed records
+- Status
+
+Allow users to inspect completed discovery jobs.
+
+## 10. Pharmacy Database
+
+Create a comprehensive pharmacy management system using an advanced data table.
+
+Include columns for:
+
+- Pharmacy name
+- Country flag
+- Country
+- City
+- Address
+- Website
+- Business email
+- Phone number
+- Pharmacy type
+- Verification status
+- Lead score
+- Outreach eligibility
+- Outreach status
+- Registration status
+- Data source
+- Last updated
+- Actions
+
+Include realistic fictional European pharmacy records.
+
+### Database Features
+
+Implement:
+
+- Search
+- Advanced filters
+- Sorting
+- Pagination
+- Multi-select checkboxes
+- Bulk actions
+- Saved filters
+- Column visibility
+- Add pharmacy
+- Edit pharmacy
+- Delete pharmacy with confirmation
+- Import CSV
+- Export CSV
+- Duplicate detection
+- Contact verification simulation
+- Assign tags
+- Assign to campaigns
+- Assign to team members
+- Block contact
+- Mark as do-not-contact
+
+Clicking a pharmacy should open a detailed profile page or side panel.
+
+### Pharmacy Detail Profile
+
+Include:
+
+- General business information
+- Contact information
+- Data sources
+- Verification history
+- Business characteristics
+- AI-generated qualification summary
+- Potential medicine sourcing needs
+- Potential inventory-related opportunities
+- Business eligibility information
+- Outreach permission status
+- Campaign participation
+- Email conversation history
+- Registration history
+- Internal notes
+- Activity timeline
+
+Clearly distinguish verified business information from AI-inferred characteristics.
+
+Do not present inferred inventory or medicine shortage information as verified facts.
+
+## 11. Interactive EU Coverage Map
+
+Create an interactive map covering the European Union.
+
+Use a frontend-compatible SVG map or another suitable client-side visualization.
+
+Each country should display:
+
+- Estimated target pharmacy count
+- Discovered pharmacies
+- Verified contacts
+- Outreach-eligible contacts
+- Emails sent
+- Interested pharmacies
+- Registered pharmacies
+- Coverage percentage
+- Campaign status
+
+All counts must be simulated demonstration data.
+
+Use color-coded geographic coverage.
+
+Highlight Austria and Germany as priority markets.
+
+Clicking a country should open its analytics panel and filtered pharmacy database.
+
+Include a country expansion strategy interface where users can:
+
+- Prioritize countries
+- Activate or pause countries
+- Set monthly discovery targets
+- Configure language preferences
+- Set outreach targets
+- Review compliance requirements
+
+## 12. Contact Enrichment and Verification
+
+Create a dedicated verification workflow accessible through the pharmacy database and AI Command Center.
+
+Display:
+
+- Email verification
+- Website verification
+- Business identity verification
+- Phone number availability
+- Source reliability
+- Duplicate matching
+- Last verification date
+- Contact confidence score
+
+Use statuses:
+
+- Verified
+- Pending
+- Unverified
+- Invalid
+- Duplicate
+- Requires Review
+
+Allow single and bulk verification actions.
+
+Simulate verification processes and update pharmacy records accordingly.
+
+Contact verification must not automatically imply legal permission to send marketing emails.
+
+## 13. AI Lead Qualification
+
+Build an intelligent lead scoring interface.
+
+Include both table view and Kanban pipeline view.
+
+Suggested lead scoring criteria:
+
+- Business relevance
+- Pharmacy type
+- Business verification
+- Potential medicine sourcing requirements
+- Potential stock optimization opportunities
+- Engagement behavior
+- Registration interest
+- Previous responses
+- Contact data quality
+
+Use configurable scoring weights.
+
+Lead classifications:
+
+- Hot Lead
+- Warm Lead
+- Cold Lead
+- Requires Review
+- Unqualified
+
+Allow users to inspect an AI-generated explanation of each score.
+
+Example:
+
+Lead Score: 89/100
+
+- Verified pharmacy business.
+- Valid business contact information.
+- Relevant pharmaceutical marketplace use case.
+- Expressed interest in medicine sourcing.
+- Responded positively to an introductory email.
+
+Include:
+
+- Recalculate lead score
+- Approve lead
+- Reject lead
+- Assign to campaign
+- Add follow-up task
+- Send to onboarding
+- Add internal notes
+
+Provide a drag-and-drop lead pipeline with stages:
+
+Discovered → Verified → Outreach Eligible → Contacted → Responded → Qualified → Registration Pending → Registered → Onboarded.
+
+## 14. Campaign Management
+
+Develop a complete email campaign management interface.
+
+Display campaign cards and table views.
+
+Campaign statuses:
+
+- Draft
+- Scheduled
+- Running
+- Paused
+- Completed
+- Requires Compliance Review
+
+### Campaign Creation Wizard
+
+Step 1: Campaign Information
+
+- Campaign name
+- Campaign description
+- Campaign objective
+- Target country
+- Campaign owner
+
+Step 2: Audience Selection
+
+- Select pharmacy database segment
+- Filter by country
+- Filter by lead score
+- Filter by business type
+- Select verified contacts
+- Apply eligibility filters
+- Exclude unsubscribed contacts
+- Exclude previously contacted pharmacies where appropriate
+
+Step 3: Email Configuration
+
+- Select template
+- Generate personalized email using AI simulation
+- Choose language
+- Configure subject line
+- Configure sender name
+- Configure reply-to address
+
+Step 4: Scheduling
+
+- Start date
+- Start time
+- Daily sending limit
+- Monthly outreach target
+- Time zone
+- Business-hour scheduling
+- Follow-up configuration
+
+Step 5: Compliance Review
+
+- Outreach eligibility check
+- Suppression list check
+- Duplicate contact check
+- Country-specific policy check
+- Unsubscribe link verification
+- Sender configuration verification
+
+Step 6: Review and Launch
+
+Display a full campaign summary before simulated execution.
+
+Only simulated contacts with an approved outreach eligibility status should be included in the launch.
+
+When launched, show incremental sending progress and simulated delivery events.
+
+Allow users to pause, resume, edit, duplicate, archive, and delete campaigns.
+
+## 15. AI Email Personalization Studio
+
+Create an advanced email composition and AI personalization workspace.
+
+Use a split-screen layout.
+
+Left panel:
+
+- Pharmacy selection
+- Campaign objective
+- Language
+- Tone
+- Personalization variables
+- Business context
+- AI instructions
+
+Right panel:
+
+- Email subject
+- Email body
+- Live email preview
+- Personalization preview
+- Desktop/mobile preview
+
+Supported language rules:
+
+- Austria: Formal German using Sie.
+- Germany: Formal German using Sie.
+- Other EU member states: English by default.
+
+Support dynamic variables such as:
+
+- Pharmacy name
+- Contact name, if legitimately available
+- City
+- Country
+- Website
+- Campaign objective
+- Pharmawood registration link
+
+Include AI actions:
+
+- Generate Email
+- Regenerate Email
+- Shorten Email
+- Make More Professional
+- Improve Subject Line
+- Translate to German
+- Translate to English
+- Generate Follow-up
+- Preview Personalization
+
+All AI generation should use realistic predefined responses and frontend simulation.
+
+Create email templates for:
+
+- Pharmawood introduction
+- Medicine sourcing opportunities
+- Stock optimization
+- Pharmacy marketplace invitation
+- MedSupply introduction
+- Registration invitation
+- Interested pharmacy follow-up
+- Registration reminder
+- Welcome and onboarding
+- Response to frequently asked questions
+
+Do not invent unsupported claims about pharmaceutical availability, prices, licenses, or guaranteed supply.
+
+## 16. Outreach Sequence Builder
+
+Create a visual drag-and-drop campaign sequence builder.
+
+Allow users to configure:
+
+- Initial introduction email
+- Wait period
+- Response condition
+- Follow-up suggestion
+- Registration invitation
+- Internal follow-up task
+- Human review step
+- Sequence completion
+
+Provide conditional branches:
+
+- Positive response
+- Negative response
+- No response
+- Registration completed
+- Unsubscribe request
+- Delivery failure
+- Compliance review required
+
+If a pharmacy unsubscribes, sends an objection, becomes ineligible, or registers, the relevant sequence should stop or transition appropriately.
+
+Provide automatic first-email functionality for eligible contacts only.
+
+The system should support manual approval and simulated automated execution modes.
+
+Include visual workflow connectors and editable timing controls.
+
+## 17. AI Inbox and Response Management
+
+Build a modern inbox inspired by professional email management platforms.
+
+Use a three-column layout:
+
+- Inbox folders and filters
+- Conversation list
+- Selected conversation
+
+Inbox categories:
+
+- All Messages
+- Interested
+- Not Interested
+- Questions
+- Registration Requests
+- Follow-up Required
+- Unsubscribe Requests
+- Bounced Emails
+- Requires Human Review
+
+Display realistic fictional incoming pharmacy responses in German and English.
+
+The AI agent should simulate:
+
+- Response classification
+- Sentiment analysis
+- Intent recognition
+- Response summarization
+- Suggested replies
+- Lead score adjustments
+- Registration assistance
+- Follow-up recommendations
+
+Allow users to:
+
+- Read email
+- Generate suggested reply
+- Edit reply
+- Send simulated reply
+- Assign conversation
+- Add internal note
+- Mark as resolved
+- Convert to qualified lead
+- Create registration task
+- Add to suppression list
+
+Support conversation history and status tracking.
+
+## 18. Pharmacy Registration Management
+
+Create a complete registration tracking module.
+
+This module represents integration with Pharmawood's existing pharmacy registration platform.
+
+Do not build an actual backend registration system.
+
+Include registration statuses:
+
+- Invitation Sent
+- Registration Started
+- Information Pending
+- Verification Pending
+- Requires Review
+- Registered
+- Rejected
+- Onboarding Completed
+
+Display:
+
+- Pharmacy name
+- Country
+- Contact email
+- Registration date
+- Registration source
+- Related campaign
+- Registration progress
+- Assigned owner
+- Last interaction
+- Status
+
+Allow users to:
+
+- Generate simulated registration invitations
+- Copy demonstration registration links
+- Resend invitations
+- Update registration status
+- Add notes
+- Review submitted information
+- Assign team members
+- Track incomplete registrations
+- Simulate registration webhook events
+
+When a pharmacy becomes registered, automatically update campaign conversion statistics and dashboard KPIs.
+
+## 19. Pharmacy Onboarding Assistant
+
+Create an AI-assisted onboarding module.
+
+Include an onboarding checklist:
+
+- Welcome message sent
+- Business information collected
+- Registration status confirmed
+- Required business verification reviewed
+- Platform introduction provided
+- Medicine sourcing workflow explained
+- Stock offering workflow explained
+- Frequently asked questions answered
+- First platform activity recorded
+- Onboarding completed
+
+Include an AI chat assistant that simulates conversations with pharmacy representatives.
+
+Example questions:
+
+- What is Pharmawood?
+- How can my pharmacy register?
+- How does medicine sourcing work?
+- How can my pharmacy offer available stock?
+- What is MedSupply?
+- How can I contact the Pharmawood team?
+
+Use approved fictional knowledge base responses.
+
+Include human escalation whenever legal, regulatory, licensing, or pharmaceutical trade eligibility questions require specialist review.
+
+The onboarding assistant must not autonomously approve medicine trading eligibility.
+
+## 20. Knowledge Base
+
+Create an editable knowledge base for the AI onboarding assistant.
+
+Include categories:
+
+- About Pharmawood
+- Pharmacy Registration
+- Platform Features
+- Medicine Sourcing
+- Available Stock
+- MedSupply
+- Frequently Asked Questions
+- Compliance Information
+- Contact and Support
+
+Allow users to:
+
+- Add article
+- Edit article
+- Delete article
+- Search articles
+- Categorize content
+- Mark articles as draft or approved
+- Preview AI answer
+- Simulate document upload
+
+Only approved knowledge base content should be used in the simulated AI assistant responses.
+
+## 21. Follow-up and Task Management
+
+Create a complete follow-up management interface with:
+
+- Kanban board
+- Table view
+- Calendar view
+
+Task categories:
+
+- Interested pharmacy follow-up
+- Registration reminder
+- Business verification
+- Compliance review
+- Email response
+- Onboarding assistance
+
+Include task priority, due date, assignee, associated pharmacy, notes, and status.
+
+Allow users to create, edit, delete, complete, and reschedule tasks.
+
+Generate simulated follow-up suggestions based on campaign responses.
+
+## 22. Email Deliverability Center
+
+Build a professional email infrastructure monitoring dashboard.
+
+This is particularly important because Pharmawood previously experienced email spam-placement issues.
+
+Display:
+
+- Sending domain health
+- Email delivery rate
+- Bounce rate
+- Hard bounces
+- Soft bounces
+- Spam complaints
+- Unsubscribe rate
+- Daily sending volume
+- Sending limit utilization
+- Domain reputation indicators
+
+Include simulated configuration checks for:
+
+- SPF
+- DKIM
+- DMARC
+- Sender identity
+- Reply-to configuration
+- Unsubscribe link
+- Bounce handling
+- Suppression lists
+
+Use a configuration checklist with statuses:
+
+- Configured
+- Pending
+- Failed
+- Requires Attention
+
+Provide actions:
+
+- Run Diagnostics
+- Check DNS Configuration
+- Send Test Email
+- Review Bounce Logs
+- Review Suppression List
+- Adjust Sending Limits
+- Pause Outreach
+
+All diagnostics and email sending must be simulated.
+
+Do not claim that successful configuration guarantees inbox placement.
+
+Include an email sending readiness score with clear explanations.
+
+## 23. Compliance Center
+
+Create an enterprise-grade compliance management module.
+
+This is a core requirement of the platform because Pharmawood intends to operate across multiple EU countries.
+
+Include:
+
+- GDPR-related data handling controls
+- Country-specific outreach rules
+- Direct-marketing permission tracking
+- Consent records where applicable
+- Documented outreach eligibility
+- Data source tracking
+- Unsubscribe management
+- Suppression lists
+- Do-not-contact lists
+- Data retention settings
+- Compliance review history
+- Audit logs
+
+### Country Policy Management
+
+Display all EU member states in a searchable table.
+
+Columns:
+
+- Country
+- Default communication language
+- Outreach policy status
+- Permission requirements
+- Approved by
+- Last reviewed
+- Active/inactive
+- Actions
+
+Use statuses:
+
+- Approved
+- Pending Legal Review
+- Restricted
+- Outreach Disabled
+
+Country policy values must be explicitly identified as illustrative demonstration configurations, not authoritative legal advice.
+
+Do not assume that publicly available business emails are automatically eligible for cold outreach.
+
+Do not permit simulated autonomous sending where permission requirements have not been satisfied.
+
+Allow a simulated compliance reviewer to approve, edit, disable, or review policies.
+
+### Suppression Management
+
+Display:
+
+- Unsubscribed pharmacies
+- Invalid contacts
+- Objected contacts
+- Blocked contacts
+- Duplicate outreach restrictions
+
+Allow users to add and remove suppression records with confirmation and audit history.
+
+Include a compliance alert dashboard and campaign eligibility checker.
+
+## 24. Third-Party Integrations Hub
+
+Build a beautiful integration marketplace because the development strategy is to use reliable existing services rather than building every component from scratch.
+
+Display integrations in categorized sections.
+
+### Pharmacy Discovery & Data
+
+- Google Places
+- Authorized pharmacy data providers
+- Business directory APIs
+- CSV data import
+- Existing Pharmawood database
+
+### Email Verification
+
+- NeverBounce
+- ZeroBounce
+- Hunter
+
+### Email Outreach
+
+- Keila
+- Brevo
+- Amazon SES
+- Mailgun
+- Postmark, subject to provider use-case policies
+
+### AI Providers
+
+- OpenAI
+- Google Gemini
+- Anthropic Claude
+
+### Workflow Automation
+
+- n8n
+- Make
+- Zapier
+
+### Pharmawood Platform
+
+- Registration API
+- Onboarding API
+- Registration webhooks
+- Existing CRM integration
+- Custom platform integration
+
+These services are illustrative integration options. Do not assume that Pharmawood has subscribed to or approved them.
+
+Every integration card should include:
+
+- Provider name
+- Logo or professional icon
+- Description
+- Category
+- Connection status
+- Last synchronized date
+- Simulated usage
+- Estimated cost category
+- Configure button
+- Connect button
+- Test Connection button
+
+Clicking Connect should open a realistic configuration modal with mock credential fields.
+
+Do not request, collect, or store real credentials.
+
+Simulate successful and unsuccessful connection tests.
+
+Include disconnect functionality.
+
+Provide an integration activity log and system dependency overview.
+
+## 25. Campaign Analytics
+
+Create a highly polished analytics module.
+
+Include the following KPIs:
+
+- Total discovered pharmacies
+- Verified contact percentage
+- Eligible outreach audience
+- Emails sent
+- Delivered emails
+- Failed emails
+- Responses
+- Positive responses
+- Qualified leads
+- Registration invitations
+- Completed registrations
+- Onboarding completions
+- Conversion rate
+- Cost per qualified lead
+- Cost per registration
+
+Include filters for:
+
+- Date range
+- Country
+- Campaign
+- Pharmacy type
+- Lead classification
+- Outreach source
+
+Create charts for:
+
+- Outreach performance over time
+- Registration conversion trends
+- Campaign comparison
+- Country-wise conversion
+- Response classification breakdown
+- Email delivery performance
+- Lead acquisition funnel
+- Monthly target versus achieved results
+
+Include an AI insights panel that generates simulated observations based on dashboard data.
+
+Example insights:
+
+- Germany has the highest number of qualified responses.
+- Austria demonstrates a stronger registration conversion rate.
+- A particular campaign requires review due to an elevated bounce rate.
+- A segment of interested pharmacies requires onboarding follow-up.
+
+Ensure all analytics use the same centralized mock dataset.
+
+Do not create contradictory or inconsistent statistics across modules.
+
+## 26. Monthly Outreach Planning and Cost Estimator
+
+Create an interactive planning tool that helps Pharmawood estimate outreach capacity and third-party operating expenses.
+
+Include editable inputs for:
+
+- Monthly pharmacy discovery target
+- Contact verification volume
+- Monthly email target
+- Daily sending limit
+- Number of sending days
+- Number of sending accounts
+- AI API usage estimate
+- Email provider cost
+- Contact verification cost
+- Data provider cost
+- Hosting cost
+- Automation service cost
+
+Calculate:
+
+- Estimated monthly outreach capacity
+- Estimated eligible contact volume
+- Estimated campaign duration
+- Estimated operating expenses
+- Estimated cost per verified contact
+
+Include editable planning scenarios for:
+
+- Pilot Campaign
+- Austria and Germany Expansion
+- Multi-country EU Campaign
+- Full EU Expansion
+
+Use 500–1,000 eligible pharmacies as an example initial monthly planning target, not a guaranteed volume.
+
+Make clear that actual capacity depends on lawful contact eligibility, available data, provider policies, and sending infrastructure.
+
+All third-party prices must be editable illustrative inputs, not presented as verified current vendor pricing.
+
+## 27. AI Agent Configuration
+
+Create a central configuration screen for controlling AI agent behavior.
+
+Include settings for:
+
+- AI model selection
+- Agent instructions
+- Agent tone
+- Language rules
+- Daily execution limits
+- Monthly execution limits
+- Discovery source preferences
+- Lead scoring weights
+- Confidence thresholds
+- Automatic versus manual approval
+- Human escalation rules
+- Business-hour execution
+- Retry behavior
+- Notification preferences
+
+Include a prompt editor for individual AI agents.
+
+Provide a Test Agent modal where users can input fictional sample pharmacy information and observe simulated agent output.
+
+Include:
+
+- Save Configuration
+- Restore Defaults
+- Duplicate Configuration
+- Test Configuration
+
+Persist settings locally.
+
+## 28. Reports and Export Center
+
+Create a report generation interface.
+
+Available reports:
+
+- Pharmacy Discovery Report
+- Contact Verification Report
+- Country Coverage Report
+- Lead Qualification Report
+- Campaign Performance Report
+- Email Deliverability Report
+- Registration Conversion Report
+- Onboarding Progress Report
+- Compliance Audit Report
+- Monthly Executive Summary
+
+Allow users to choose:
+
+- Date range
+- Country
+- Campaign
+- Relevant metrics
+- Export format
+
+Implement actual frontend CSV export for available mock data.
+
+Provide printable reports and browser print-to-PDF functionality.
+
+Include realistic report previews.
+
+Do not create nonfunctional download buttons.
+
+## 29. Notifications and Activity Logs
+
+Build a complete notification center.
+
+Include notification examples:
+
+- Discovery job completed
+- New qualified pharmacy lead
+- Positive campaign response
+- Registration completed
+- Onboarding completed
+- Invalid email detected
+- Campaign paused
+- Compliance review required
+- Integration disconnected
+- Sending limit reached
+
+Allow users to:
+
+- Mark as read
+- Mark all as read
+- Filter notifications
+- Delete notifications
+- Navigate to the relevant module
+
+Create centralized activity and audit logs.
+
+Include:
+
+- Timestamp
+- User or agent
+- Action performed
+- Related entity
+- Previous status
+- Updated status
+- Result
+
+Every significant frontend action should create a simulated audit log entry.
+
+## 30. Team Management
+
+Create a demonstration team management module.
+
+Display team members in a professional table with:
+
+- Name
+- Email
+- Role
+- Status
+- Assigned campaigns
+- Assigned tasks
+- Last active
+- Actions
+
+Allow users to add, edit, deactivate, and remove mock team members.
+
+Include a role permission matrix.
+
+All access control is simulated frontend behavior, not actual security enforcement.
+
+## 31. Application Settings
+
+Include settings sections for:
+
+- Organization profile
+- Company branding
+- Business details
+- Language preferences
+- Time zone
+- Country priorities
+- Email sender settings
+- Default sending limits
+- Notification preferences
+- Automation settings
+- Data retention preferences
+- Demo data management
+
+Allow users to update settings and persist them in localStorage.
+
+Include Reset Demo Data functionality with a confirmation modal.
+
+## 32. English and German Localization
+
+Implement an application-wide English/German language switcher.
+
+All major interface labels, navigation items, buttons, status labels, and form fields should support both languages.
+
+For pharmacy communications:
+
+- Use professional formal German with Sie for Austria and Germany.
+- Use English for other EU countries by default.
+
+Language preferences should be saved locally.
+
+## 33. Realistic Mock Data Requirements
+
+Populate every module with meaningful demonstration data.
+
+Include at least:
+
+- 150 fictional pharmacy records
+- 27 EU country records
+- 12 AI agents
+- 10 discovery jobs
+- 8 email campaigns
+- 12 email templates
+- 5 outreach sequences
+- 30 email conversations
+- 35 qualified leads
+- 20 registration records
+- 15 onboarding records
+- 20 follow-up tasks
+- 20 integration options
+- 15 knowledge base articles
+- 40 activity and audit records
+- 20 notifications
+- 5 team members
+
+Use realistic German, Austrian, French, Italian, Spanish, Dutch, and other European-style pharmacy names without representing actual businesses as contacted customers.
+
+Use reserved example domains and fictional contact information.
+
+All dates, statuses, campaign counts, lead scores, and analytics must remain internally consistent.
+
+No page should look empty or unfinished when opened for the first time.
+
+## 34. Complete Interactive Demonstration Scenario
+
+Implement a guided demonstration workflow so the client can experience the complete platform.
+
+Scenario:
+
+1. Administrator logs in.
+2. Administrator views the executive dashboard.
+3. Administrator starts a pharmacy discovery job for Austria.
+4. AI Discovery Agent simulates discovering new pharmacies.
+5. Contact Enrichment Agent verifies sample records.
+6. New pharmacies appear in the database.
+7. Lead Qualification Agent assigns scores.
+8. Compliance Agent checks demonstration outreach eligibility.
+9. Administrator creates a campaign targeting eligible pharmacies.
+10. AI generates personalized formal German emails.
+11. Campaign is launched in simulation mode.
+12. Email delivery statistics update automatically.
+13. Simulated pharmacy responses appear in the AI Inbox.
+14. AI identifies interested pharmacies.
+15. Interested leads move into the qualification pipeline.
+16. Registration invitations are generated.
+17. A simulated registration event is received.
+18. Registered pharmacies enter the onboarding workflow.
+19. Onboarding tasks are completed.
+20. Dashboard analytics and campaign conversion statistics update.
+21. Administrator exports a campaign performance report.
+
+This entire scenario must work through connected frontend state management.
+
+Do not require any actual backend or external services to complete it.
+
+## 35. UI Interactivity and Quality Requirements
+
+Every interactive element must work.
+
+Specifically implement:
+
+- Functional sidebar navigation
+- Functional global search
+- Working forms with validation
+- Functional modals and drawers
+- Real-time search filters
+- Table sorting
+- Pagination
+- Editable data records
+- Bulk selection and actions
+- Drag-and-drop pipelines
+- Campaign creation wizards
+- Simulated AI generation
+- Simulated agent processing
+- Campaign pause and resume
+- Functional emergency stop
+- Interactive charts
+- Interactive country map
+- Working CSV downloads
+- Printable reports
+- Language switching
+- Notification actions
+- Persistent local application state
+- Loading skeletons
+- Progress indicators
+- Toast notifications
+- Error and success states
+- Confirmation dialogs
+- Responsive layouts
+
+Do not use alert boxes as substitutes for proper professional interfaces.
+
+Do not leave TODO comments, unfinished features, broken navigation, empty components, or coming-soon pages.
+
+## 36. Responsive Design
+
+Prioritize a desktop-first enterprise SaaS experience, especially for:
+
+- 1920px desktop
+- 1440px desktop
+- 1280px laptop
+
+Also ensure the application is responsive on tablets and mobile devices.
+
+On smaller devices:
+
+- Collapse the sidebar.
+- Convert complex tables into horizontally scrollable views.
+- Adjust dashboard grids.
+- Maintain readable typography.
+- Keep all critical actions accessible.
+
+## 37. Final Development Instructions
+
+Build the complete frontend application, not merely a landing page, wireframe, design concept, or collection of static screenshots.
+
+Create all routes, components, layouts, sample datasets, dialogs, charts, workflows, forms, and simulated interactions.
+
+Use Pharmawood's branding throughout the experience.
+
+Prioritize both visual excellence and genuine frontend functionality.
+
+The final deliverable must look and behave like a complete AI-powered pharmacy acquisition and outreach SaaS platform.
+
+It must be suitable for a professional live demonstration to Pharmawood's business stakeholders.
+
+**FINAL NON-NEGOTIABLE REQUIREMENT: THIS IS A 100% FRONTEND-ONLY APPLICATION.**
+
+Do not implement a backend, database server, actual email delivery, real scraping, real API calls, live integrations, or external authentication.
+
+All functionality must be demonstrated using realistic mock data, frontend state management, simulated operations, and localStorage persistence.
+
+Generate the actual application code and render the working application. Do not respond with only a development plan or explanation.
+
+Begin building the application now.
